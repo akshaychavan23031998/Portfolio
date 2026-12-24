@@ -4,7 +4,13 @@ export default defineConfig({
   fullyParallel: true,
   timeout: 60_000,
   workers: 2,
-  use: { baseURL: "http://127.0.0.1:3000", trace: "on-first-retry" },
+  use: { baseURL: "http://127.0.0.1:3100", trace: "on-first-retry" },
+  webServer: {
+    command: "npm run start -- -p 3100",
+    url: "http://127.0.0.1:3100",
+    reuseExistingServer: false,
+    timeout: 120_000,
+  },
   projects: [
     { name: "desktop", use: { ...devices["Desktop Chrome"] } },
     {

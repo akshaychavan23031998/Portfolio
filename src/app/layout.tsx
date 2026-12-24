@@ -1,7 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import { Geist, JetBrains_Mono, Manrope } from "next/font/google";
-import { Providers } from "@/components/providers";
 import { GlobalChrome } from "@/components/layout/global-chrome";
+import { Providers } from "@/components/providers";
 import { siteConfig } from "@/config/site";
 import "locomotive-scroll/locomotive-scroll.css";
 import "./reference.css";
@@ -12,12 +12,14 @@ const geist = Geist({
   display: "swap",
   variable: "--font-geist",
 });
+
 const manrope = Manrope({
   subsets: ["latin"],
   weight: ["400", "500", "600", "700", "800"],
   display: "swap",
   variable: "--font-manrope",
 });
+
 const jetBrainsMono = JetBrains_Mono({
   subsets: ["latin"],
   weight: ["400", "500"],
@@ -55,6 +57,7 @@ export const metadata: Metadata = {
     description: siteConfig.description,
   },
 };
+
 export const viewport: Viewport = {
   width: "device-width",
   initialScale: 1,
@@ -81,6 +84,7 @@ export default function RootLayout({
       url: siteConfig.url,
     },
   ];
+
   return (
     <html
       lang="en"
@@ -91,6 +95,32 @@ export default function RootLayout({
         <Providers>
           <GlobalChrome>{children}</GlobalChrome>
         </Providers>
+
+        <script
+          dangerouslySetInnerHTML={{
+            __html: `
+              (() => {
+                if (window.location.pathname !== "/") return;
+                const loadRuntime = () => {
+                  if (document.getElementById("portfolio-reference-runtime")) return;
+                  const script = document.createElement("script");
+                  script.id = "portfolio-reference-runtime";
+                  script.src = "/reference-runtime.js";
+                  script.async = false;
+                  document.body.appendChild(script);
+                };
+                if (document.readyState === "loading") {
+                  document.addEventListener("DOMContentLoaded", loadRuntime, {
+                    once: true,
+                  });
+                } else {
+                  loadRuntime();
+                }
+              })();
+            `,
+          }}
+        />
+
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{
