@@ -1,5 +1,17 @@
 export const experience = [
   {
+    date: "Sep 2026 — Nov 2026",
+    role: "Software Development Engineer I",
+    tag: "Micro-Drama / OTT",
+    company: "TerraByte Technologies Pvt Ltd (PlotPix) · Bengaluru",
+    bullets: [
+      "Built PlotPix’s end-to-end observability system using Sentry, Flutter, Node.js, SQLite, and NAS, enabling P0/P1 monitoring and improving bug tracking from 10% to 60%.",
+      "Automated 2 AM IST Playwright health checks using TypeScript for playback, paywalls, chat, and subtitles, enabling early failure detection.",
+      "Developed Story Vault, enabling Booster subscribers to permanently unlock 1 story/month, increasing retention from 10% to 35%.",
+      "Built customized payment recovery links integrating CodaPay, Stripe, and StarButton, enabling users to retry failed payments.",
+    ],
+  },
+  {
     date: "Nov 2025 — Apr 2026",
     role: "Software Development Engineer I",
     tag: "AI CRM",

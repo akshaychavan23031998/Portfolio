@@ -37,7 +37,7 @@ export default function OpenGraphImage() {
         <span>SYSTEMS.</span>
       </div>
       <div style={{ display: "flex", color: "#9299aa", fontSize: 25 }}>
-        Full Stack Engineer · Product Engineer · Backend-minded
+        Full Stack Developer · Backend Developer · GenAI Developer
       </div>
     </div>,
     size,

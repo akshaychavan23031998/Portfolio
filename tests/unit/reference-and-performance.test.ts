@@ -103,7 +103,7 @@ test("requested skills, domains, and email actions are centralized", () => {
   expect(skills.match(/"Go"/g)).toHaveLength(1);
   expect(skills.match(/"gRPC"/g)).toHaveLength(1);
   expect(skills.match(/"Kubernetes"/g)).toHaveLength(1);
-  expect(skills.match(/"JavaScript"/g)).toHaveLength(1);
+  expect(skills.match(/"JavaScript \(ES6\+\)"/g)).toHaveLength(1);
   expect(skills.match(/"Grafana"/g)).toHaveLength(1);
   expect(experience).toContain('tag: "AI CRM"');
   expect(experience).toContain('tag: "Banking"');

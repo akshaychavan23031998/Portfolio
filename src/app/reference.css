@@ -2172,3 +2172,81 @@ nav,
 .next-image-fill {
   object-fit: cover;
 }
+/* Capability map — grouped engineering skills */
+.capability-groups {
+  display: grid;
+  gap: 32px;
+  min-width: 0;
+}
+
+.capability-group {
+  min-width: 0;
+}
+
+.capability-group-heading {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 14px;
+}
+
+.capability-group-number {
+  flex-shrink: 0;
+  font-family: var(--font-mono, monospace);
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--accent2, currentColor);
+}
+
+.capability-group-title {
+  margin: 0;
+  font-family: var(--font-mono, monospace);
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 1.5;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: inherit;
+  opacity: 0.75;
+}
+
+.capability-group-divider {
+  flex: 1;
+  min-width: 16px;
+  height: 1px;
+  background: currentColor;
+  opacity: 0.12;
+}
+
+.capability-group .stack-grid {
+  margin-top: 0;
+}
+
+.capability-group .stack-card {
+  min-width: 0;
+}
+
+.stack-card-icon {
+  display: block;
+  width: 28px;
+  height: 28px;
+  margin-bottom: 14px;
+  color: var(--accent2, currentColor);
+  flex-shrink: 0;
+}
+
+@media (max-width: 680px) {
+  .capability-groups {
+    gap: 24px;
+  }
+
+  .capability-group-heading {
+    gap: 8px;
+    margin-bottom: 12px;
+  }
+
+  .capability-group-title {
+    font-size: 11px;
+    letter-spacing: 0.05em;
+  }
+}
